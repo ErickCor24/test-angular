@@ -1,0 +1,19 @@
+<form (ngSubmit)="onSubmit()" id="form-vehicle-add" [formGroup]="formGroup">
+  <div class="input-container">
+    <label class="label" for="id-input">Id</label>
+    <input class="input" id="id-input" type="text" formControlName="id" type="text">
+  </div>
+  <div class="input-container">
+    <label class="label" for="name-input">Name</label>
+    <input class="input" id="name-input" type="text" formControlName="name" type="text">
+  </div>
+  <div class="input-container">
+    <label class="label" for="price-input">Price</label>
+    <input class="input" id="price-input" type="text" formControlName="price" type="text">
+  </div>
+  <div class="input-container">
+    <label class="label" for="description-input">Description</label>
+    <input class="input" id="description-input" type="text" formControlName="description" type="text">
+  </div>
+  <app-button type="submit" label="Submit"></app-button>  
+</form>

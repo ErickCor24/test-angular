@@ -1,0 +1,28 @@
+<h1 class="text-3xl">User List</h1>
+
+<div class="px-4 py-2 flex flex-column justify-center items-center w-full gap-5 mt-10">
+  @if(isLoading) {
+  <mat-spinner color="primary"></mat-spinner>
+  <span class="spinner spinner-lg">Loading...</span>
+
+  } @else if(isError) {
+  <p class="text-red-600 text-center text-2xl">X Something went wrong</p>
+  }
+</div>
+
+
+
+<div class="grid grid-cols-3">
+  @for (user of users; track $index) {
+  <div class="user-card m-2 px-1 py-2 border-b-2 border-gray-200 rounded">
+    <p>Id: {{user.id}}</p>
+    <p>{{user.title}}</p>
+    @if(user.completed) {
+    <p>Active: <span class="text-green-600">{{user.completed.toString() | uppercase}}</span></p>
+    }
+    @else {
+    <p>Status: <span class="text-red-600">{{user.completed.toString() | uppercase}}</span></p>
+    }
+  </div>
+  }
+</div>
